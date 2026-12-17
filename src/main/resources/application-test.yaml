@@ -1,0 +1,15 @@
+spring:
+  config:
+    activate:
+      on-profile: test
+  r2dbc:
+    pool:
+      initial-size: 0
+  liquibase:
+    enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
