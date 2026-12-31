@@ -30,7 +30,7 @@ dependencies {
     testImplementation("org.testcontainers:testcontainers-junit-jupiter")
     testImplementation("org.testcontainers:testcontainers-postgresql")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-    implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.3.0")
+    implementation("org.springdoc:springdoc-openapi-starter-webflux-ui:3.3.1")
 }
 
 kotlin {
